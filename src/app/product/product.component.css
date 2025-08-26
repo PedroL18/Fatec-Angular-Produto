@@ -1,0 +1,8 @@
+p {
+    color: #FFF;
+    background-color: green;
+}
+
+.borda{
+    border: 10px solid #f00;
+}
